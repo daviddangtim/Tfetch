@@ -1,0 +1,24 @@
+app:
+  name: "tfetch"
+  version: "1.0.0"
+
+database:
+  host: "localhost"
+  port: 5433
+  user: "tfetch"
+  password: "tfetch"
+  database: "tfetch"
+  sslmode: "disable"
+  maxconns: 25
+  minconns: 5
+  migrations_dir: "migrations"
+
+download:
+  concurrent: 4
+  chunks_per_file: 8
+  chunk_size: 1048576  #1mb
+  timeout: 30
+
+storage:
+  download_dir: "~/Downloads"
+  temp_dir: "/tmp/tfetch"
